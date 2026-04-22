@@ -1,0 +1,131 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f8ff;
+  --card: #ffffff;
+  --primary: #1f3c88;
+  --secondary: #5893d4;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #dde3f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(120deg, #eef3ff, var(--bg));
+  color: var(--text);
+}
+
+.hero {
+  padding: 2rem 1.5rem;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  color: white;
+}
+
+.hero h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  max-width: 880px;
+  line-height: 1.5;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-actions input,
+.hero-actions select {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 10px;
+  min-width: 260px;
+}
+
+main {
+  padding: 1.5rem;
+}
+
+.overview,
+.module-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+}
+
+.module-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.module-tag {
+  background: #e7efff;
+  color: #1d4ed8;
+  border: 1px solid #c6d6ff;
+  padding: 0.18rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.summary {
+  color: var(--muted);
+  margin-top: 0.4rem;
+}
+
+details {
+  margin-top: 0.7rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.55rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.code-blocks {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+pre {
+  margin: 0;
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 8px;
+  padding: 0.8rem;
+  overflow: auto;
+}
+
+footer {
+  padding: 1rem 1.5rem 2rem;
+  color: var(--muted);
+}
+
+@media (min-width: 980px) {
+  .code-blocks {
+    grid-template-columns: 1fr 1fr;
+  }
+}

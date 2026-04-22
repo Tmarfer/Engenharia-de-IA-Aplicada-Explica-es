@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel de Estudos — Fundamentos de IA e LLMs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Painel de Estudos: Fundamentos de IA e LLMs para Programadores</h1>
+      <p>
+        Um guia didático e progressivo para revisar os 10 módulos da disciplina,
+        com foco em quem está começando e já conhece o básico de <strong>Java</strong>
+        e <strong>JavaScript</strong>.
+      </p>
+      <div class="hero-actions">
+        <input id="searchInput" type="search" placeholder="Busque por tema, módulo, palavra-chave..." />
+        <select id="levelSelect" aria-label="Filtrar por nível">
+          <option value="all">Todos os níveis</option>
+          <option value="iniciante">Iniciante</option>
+          <option value="intermediario">Intermediário</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section class="overview">
+        <h2>Como estudar com este painel</h2>
+        <ol>
+          <li><strong>Comece pela visão geral</strong> de cada módulo.</li>
+          <li><strong>Entenda os conceitos-chave</strong> com exemplos práticos.</li>
+          <li><strong>Compare Java e JavaScript</strong> para fixar a base técnica.</li>
+          <li><strong>Faça os desafios rápidos</strong> antes de avançar.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Módulos da disciplina</h2>
+        <div id="modulesContainer" class="modules-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Nota: o conteúdo abaixo foi estruturado como guia didático inicial. Se você compartilhar o caderno do Notion em modo público,
+        podemos sincronizar os detalhes exatos de cada módulo.
+      </p>
+    </footer>
+
+    <template id="moduleTemplate">
+      <article class="module-card">
+        <div class="module-header">
+          <span class="module-tag"></span>
+          <h3></h3>
+        </div>
+        <p class="summary"></p>
+
+        <details>
+          <summary>Conceitos-chave</summary>
+          <ul class="concepts"></ul>
+        </details>
+
+        <details>
+          <summary>Exemplo prático (Java e JavaScript)</summary>
+          <div class="code-blocks">
+            <div>
+              <h4>Java</h4>
+              <pre><code class="java-code"></code></pre>
+            </div>
+            <div>
+              <h4>JavaScript</h4>
+              <pre><code class="js-code"></code></pre>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary>Mini desafio</summary>
+          <p class="challenge"></p>
+        </details>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
